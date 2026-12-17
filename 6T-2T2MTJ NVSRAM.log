@@ -1,0 +1,58 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\sayan\OneDrive\Desktop\Reserch\memristorSRAM\6T-2T2MTJ NVSRAM.net
+Start Time: Thu Dec 10 20:59:49 2026
+Options:allow_ambiguous_models
+C:\Users\sayan\OneDrive\Desktop\Reserch\memristorSRAM\180nm_bulk.txt(19): Ignoring unknown model parameter. This may or may not be a problem.
++xw=  0                    binflag=  0
+                           ^^^^^^^^^^^
+C:\Users\sayan\OneDrive\Desktop\Reserch\memristorSRAM\180nm_bulk.txt(79): Ignoring unknown model parameter. This may or may not be a problem.
++binflag=  0               Dwg= 0.00                   Dwb= 0.00
+ ^^^^^^^^^^^
+C:\Users\sayan\OneDrive\Desktop\Reserch\memristorSRAM\180nm_bulk.txt(83): Ignoring unknown model parameter. This may or may not be a problem.
++rsc= 0                    rdc= 0
+ ^^^^^^
+C:\Users\sayan\OneDrive\Desktop\Reserch\memristorSRAM\180nm_bulk.txt(83): Ignoring unknown model parameter. This may or may not be a problem.
++rsc= 0                    rdc= 0
+                           ^^^^^^
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter LDIF
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter CTA
+Ignoring BSIM parameter CTP
+Ignoring BSIM parameter PTA
+Ignoring BSIM parameter PTP
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Compress1stOrder = true
+Compress2ndOrder = true
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Instance "M7": Length shorter than recommended for a level 1 MOSFET.
+Instance "M7": Width narrower than recommended for a level 1 MOSFET.
+Instance "M8": Length shorter than recommended for a level 1 MOSFET.
+Instance "M8": Width narrower than recommended for a level 1 MOSFET.
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.729 seconds.
+Total iterations: 7027
+
+Files loaded:
+C:\Users\sayan\OneDrive\Desktop\Reserch\memristorSRAM\6T-2T2MTJ NVSRAM.net
+C:\Users\sayan\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\sayan\OneDrive\Desktop\Reserch\memristorSRAM\180nm_bulk.txt
+C:\Users\sayan\OneDrive\Desktop\Reserch\memristorSRAM\MTJ.sub
+
+e_backup: INTEG(V(VDD)*I(VDD_SRC))=-3.24901126506e-16 FROM 7.5e-09 TO 1.25e-08
+e_restore: INTEG(V(VDD)*I(VDD_SRC))=-3.58064627492e-15 FROM 1.5e-08 TO 1.7e-08

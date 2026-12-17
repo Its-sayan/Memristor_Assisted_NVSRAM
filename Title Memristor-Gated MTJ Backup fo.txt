@@ -1,0 +1,8 @@
+Title: Memristor-Gated MTJ Backup for Energy-Efficient Non-Volatile SRAM in Event-Driven Edge Processors
+
+Core claim: A memristor in series with the MTJ backup path, controlled by a data-change flag, reduces backup energy by eliminating redundant MTJ writes in event-driven workloads, while preserving SRAM-speed read/write, non-volatile retention, and restore latency comparable to conventional MTJ NVSRAM.
+
+1---- Single-MTJ nvSRAM for Intermittent AI Computation
+2---- RRAM-Based 6T1R nvSRAM for Edge Devices
+3---- MTJ LTspice Model and NVSRAM Cell Structure Patent
+4---- https://www.researchgate.net/publication/4350105_Spintronic_Device_Based_Non-volatile_Low_Standby_Power_SRAM/figures?lo=1
